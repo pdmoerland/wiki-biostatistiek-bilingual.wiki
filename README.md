@@ -33,4 +33,4 @@ git clone https://github.com/pdmoerland/wiki-biostatistiek-bilingual.wiki.git
 - Dutch pages use decimal commas (0,05); English pages use decimal points (0.05).
 - Add new pages (in both languages) to `_Sidebar.md`.
 
-Questions: statistiek@amsterdamumc.nl
+Questions: edsconsult@amsterdamumc.nl
